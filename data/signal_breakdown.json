@@ -5,7 +5,7 @@
       "name": "Intelligence Engine (5-Agent Debate)",
       "score": 0.0,
       "direction": "NEUTRO",
-      "detail": "Veredicto: HOLD \u00b7 Confianza: 50% \u00b7 Sizing: ?%",
+      "detail": "Veredicto: HOLD \u00b7 Confianza: 50% \u00b7 Sizing: ?% (hace 77h)",
       "weight": 0.35,
       "raw": {
         "verdict": "HOLD",
@@ -40,11 +40,11 @@
       "name": "Modelo ML (XGBoost 14d)",
       "score": 1.0,
       "direction": "MUY ALCISTA",
-      "detail": "P(suba 14d): 91% \u00b7 Se\u00f1al: BUY \u00b7 Confianza: 81.9%",
+      "detail": "P(suba 14d): 89% \u00b7 Se\u00f1al: BUY \u00b7 Confianza: 78.8%",
       "weight": 0.2,
       "raw": {
-        "expected_return": 0.4094,
-        "confidence": 0.8188,
+        "expected_return": 0.3938,
+        "confidence": 0.7876,
         "signal": "BUY"
       }
     },
@@ -62,30 +62,30 @@
     },
     {
       "name": "Forecast 30d (Ridge+XGB Ensemble)",
-      "score": -0.033,
+      "score": -0.027,
       "direction": "NEUTRO",
       "detail": "Precio objetivo: 1262.1 USc/bu \u00b7 Retorno: -0.3% (informativo, no pondera)",
       "weight": 0.0,
       "raw": {
-        "forecast": 1262.12,
-        "return_pct": -0.33
+        "forecast": 1262.14,
+        "return_pct": -0.27
       }
     },
     {
       "name": "Estacionalidad Hist\u00f3rica",
-      "score": 0.47,
+      "score": 0.16,
       "direction": "ALCISTA",
-      "detail": "Nov: retorno hist\u00f3rico promedio +2.4% \u00b7 \u00b11\u03c3: [-2.2%, +6.9%]",
+      "detail": "Dic: retorno hist\u00f3rico promedio +0.8% \u00b7 \u00b11\u03c3: [-3.4%, +5.0%]",
       "weight": 0.0,
       "raw": {
-        "month": 11,
-        "avg_pct": 2.35
+        "month": 12,
+        "avg_pct": 0.8
       }
     }
   ],
   "composite_score": 61,
   "composite_raw": 0.213,
   "composite_signal": "BUY",
-  "as_of": "2026-11-27",
-  "_cached_at": "2026-11-27T22:26:21.110059+00:00"
+  "as_of": "2026-12-01",
+  "_cached_at": "2026-12-01T04:20:17.539919+00:00"
 }

@@ -3138,5 +3138,25 @@
         "forecast_price": 1261.09
       }
     }
+  },
+  {
+    "snapshot_date": "2026-12-01",
+    "price_at_snapshot": 1265.5,
+    "signal": "BUY",
+    "score": 61,
+    "horizons": {
+      "7": {
+        "target_date": "2026-12-08",
+        "forecast_price": 1261.3
+      },
+      "14": {
+        "target_date": "2026-12-15",
+        "forecast_price": 1261.3
+      },
+      "30": {
+        "target_date": "2026-12-30",
+        "forecast_price": 1261.3
+      }
+    }
   }
 ]

@@ -1,17 +1,17 @@
 {
   "ok": true,
-  "timestamp": "2026-11-27T19:26:26.447787",
+  "timestamp": "2026-12-01T01:20:26.387335",
   "from_cache": false,
   "current_state": {
-    "basis_usd_ton": -44.82,
-    "cbot_usd_ton": 456.82,
-    "local_est_usd_ton": 412.0,
-    "zscore_5y": -5.04,
+    "basis_usd_ton": -41.27,
+    "cbot_usd_ton": 465.27,
+    "local_est_usd_ton": 424.0,
+    "zscore_5y": -4.19,
     "regime": "very_wide",
     "regime_label": "Muy amplio (descuento excesivo — esperar)",
-    "garch_vol": 3.73,
-    "mean_5y": -22.9,
-    "std_5y": 4.35
+    "garch_vol": 3.759,
+    "mean_5y": -22.92,
+    "std_5y": 4.38
   },
   "seasonal_pattern": {
     "1": -20,
@@ -30,51 +30,51 @@
   "forecasts": {
     "7d": {
       "horizon_days": 7,
-      "current_basis": -44.82,
-      "expected_basis": -40.7,
-      "change_expected": 4.12,
+      "current_basis": -41.27,
+      "expected_basis": -37.51,
+      "change_expected": 3.76,
       "quantiles": {
-        "q10": -52.4,
-        "q25": -46.88,
-        "q50": -40.66,
-        "q75": -34.45,
-        "q90": -28.87
+        "q10": -49.48,
+        "q25": -43.72,
+        "q50": -37.61,
+        "q75": -31.24,
+        "q90": -25.62
       },
-      "prob_tighter_pct": 66.8,
+      "prob_tighter_pct": 65.8,
       "hedge_recommendation": "ESPERAR — basis se espera que mejore",
-      "garch_daily_vol": 3.73
+      "garch_daily_vol": 3.759
     },
     "15d": {
       "horizon_days": 15,
-      "current_basis": -44.82,
-      "expected_basis": -36.46,
-      "change_expected": 8.36,
+      "current_basis": -41.27,
+      "expected_basis": -33.58,
+      "change_expected": 7.69,
       "quantiles": {
-        "q10": -54.06,
-        "q25": -45.91,
-        "q50": -36.65,
-        "q75": -27.11,
-        "q90": -18.75
+        "q10": -51.62,
+        "q25": -43.19,
+        "q50": -33.65,
+        "q75": -24.13,
+        "q90": -15.28
       },
-      "prob_tighter_pct": 72.3,
+      "prob_tighter_pct": 71.0,
       "hedge_recommendation": "ESPERAR — basis se espera que mejore",
-      "garch_daily_vol": 3.73
+      "garch_daily_vol": 3.759
     },
     "30d": {
       "horizon_days": 30,
-      "current_basis": -44.82,
-      "expected_basis": -29.41,
-      "change_expected": 15.41,
+      "current_basis": -41.27,
+      "expected_basis": -28.33,
+      "change_expected": 12.94,
       "quantiles": {
-        "q10": -54.93,
-        "q25": -43.1,
-        "q50": -29.68,
-        "q75": -16.12,
-        "q90": -3.44
+        "q10": -54.01,
+        "q25": -41.82,
+        "q50": -28.23,
+        "q75": -14.98,
+        "q90": -2.59
       },
-      "prob_tighter_pct": 78.0,
+      "prob_tighter_pct": 74.2,
       "hedge_recommendation": "ESPERAR — basis se espera que mejore",
-      "garch_daily_vol": 3.73
+      "garch_daily_vol": 3.759
     }
   }
 }
