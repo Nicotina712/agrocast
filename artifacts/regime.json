@@ -9,49 +9,49 @@
     "vol_p33": 0.0105,
     "vol_p66": 0.0113,
     "news_velocity_7d": 1.0,
-    "iv_atm": 0.7183,
-    "ma90_slope": 0.00105,
-    "price_vs_ma90": 0.0168
+    "iv_atm": 0.0156,
+    "ma90_slope": 0.00155,
+    "price_vs_ma90": 0.0264
   },
-  "as_of": "2026-12-01T01:20:09",
+  "as_of": "2026-12-02T09:03:38",
   "hmm": {
     "ok": true,
     "n_states": 3,
     "lookback_days": 1440,
     "current_state": "low_vol",
-    "current_proba": 0.84,
+    "current_proba": 0.88,
     "state_probs": {
-      "medium_vol": 0.16,
-      "low_vol": 0.84,
+      "low_vol": 0.88,
+      "medium_vol": 0.12,
       "high_vol": 0.0
     },
     "state_freq": {
-      "medium_vol": 312,
-      "low_vol": 1056,
-      "high_vol": 72
+      "low_vol": 1059,
+      "medium_vol": 310,
+      "high_vol": 71
     },
     "transition_matrix": [
       [
-        0.933,
-        0.058,
-        0.01
-      ],
-      [
-        0.016,
-        0.983,
+        0.984,
+        0.015,
         0.001
       ],
       [
-        0.056,
+        0.055,
+        0.939,
+        0.006
+      ],
+      [
         0.0,
-        0.944
+        0.042,
+        0.958
       ]
     ],
     "transition_labels": [
-      "medium_vol",
       "low_vol",
+      "medium_vol",
       "high_vol"
     ],
-    "explanation": "Mercado en estado 'low_vol' con probabilidad 84%. En la \u00faltima ventana (1440d), 1056 d\u00edas estuvieron en este r\u00e9gimen."
+    "explanation": "Mercado en estado 'low_vol' con probabilidad 88%. En la \u00faltima ventana (1440d), 1059 d\u00edas estuvieron en este r\u00e9gimen."
   }
 }
