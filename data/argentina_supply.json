@@ -1,9 +1,9 @@
 {
   "cepo_activo": false,
-  "spread_pct": 1.5,
-  "usd_oficial": 1640.0,
-  "usd_blue": 1665.0,
-  "usd_mep": 1645.0,
+  "spread_pct": 1.8,
+  "usd_oficial": 1645.0,
+  "usd_blue": 1675.0,
+  "usd_mep": 1655.0,
   "retenciones_soja": 33.0,
   "retenciones_source": "reference_table",
   "ciara_liquidaciones_usd_mm": 400,
@@ -12,7 +12,7 @@
   "impacto_precio": "NEUTRAL",
   "razonamiento": "Oferta argentina dentro de parámetros normales.",
   "factores": [
-    "Brecha cambiaria 2% (oficial $1640.0 / blue $1665.0)",
+    "Brecha cambiaria 2% (oficial $1645.0 / blue $1675.0)",
     "Retenciones soja 33%",
     "Liquidaciones CIARA ~400 MM USD/sem",
     "Brecha 2%: sin cepo relevante",
@@ -20,7 +20,7 @@
     "CIARA 400MM/sem: liquidación lenta"
   ],
   "fuente": "Bluelytics + AFIP + CIARA",
-  "ultima_actualizacion": "2026-12-02",
+  "ultima_actualizacion": "2026-12-03",
   "nota": "Argentina + Brasil = ~80% exportaciones mundiales de soja",
-  "_ts": 1796213035.8025198
+  "_ts": 1796314306.1684039
 }
