@@ -5,7 +5,7 @@
       "name": "Intelligence Engine (5-Agent Debate)",
       "score": 0.0,
       "direction": "NEUTRO",
-      "detail": "Veredicto: HOLD \u00b7 Confianza: 50% \u00b7 Sizing: ?% (hace 29h)",
+      "detail": "Veredicto: HOLD \u00b7 Confianza: 50% \u00b7 Sizing: ?% (hace 77h)",
       "weight": 0.35,
       "raw": {
         "verdict": "HOLD",
@@ -40,11 +40,11 @@
       "name": "Modelo ML (XGBoost 14d)",
       "score": 1.0,
       "direction": "MUY ALCISTA",
-      "detail": "P(suba 14d): 86% \u00b7 Se\u00f1al: BUY \u00b7 Confianza: 71.4%",
+      "detail": "P(suba 14d): 85% \u00b7 Se\u00f1al: BUY \u00b7 Confianza: 70.3%",
       "weight": 0.2,
       "raw": {
-        "expected_return": 0.3572,
-        "confidence": 0.7144,
+        "expected_return": 0.3515,
+        "confidence": 0.7031,
         "signal": "BUY"
       }
     },
@@ -62,30 +62,30 @@
     },
     {
       "name": "Forecast 30d (Ridge+XGB Ensemble)",
-      "score": -0.016,
+      "score": 0.022,
       "direction": "NEUTRO",
-      "detail": "Precio objetivo: 1256.0 USc/bu \u00b7 Retorno: -0.2% (informativo, no pondera)",
+      "detail": "Precio objetivo: 1260.7 USc/bu \u00b7 Retorno: +0.2% (informativo, no pondera)",
       "weight": 0.0,
       "raw": {
-        "forecast": 1256.01,
-        "return_pct": -0.16
+        "forecast": 1260.74,
+        "return_pct": 0.22
       }
     },
     {
       "name": "Estacionalidad Hist\u00f3rica",
-      "score": 0.182,
+      "score": 0.188,
       "direction": "ALCISTA",
-      "detail": "Dic: retorno hist\u00f3rico promedio +0.9% \u00b7 \u00b11\u03c3: [-3.3%, +5.1%]",
+      "detail": "Dic: retorno hist\u00f3rico promedio +0.9% \u00b7 \u00b11\u03c3: [-3.2%, +5.1%]",
       "weight": 0.0,
       "raw": {
         "month": 12,
-        "avg_pct": 0.91
+        "avg_pct": 0.94
       }
     }
   ],
   "composite_score": 61,
   "composite_raw": 0.213,
   "composite_signal": "BUY",
-  "as_of": "2026-12-04",
-  "_cached_at": "2026-12-04T21:45:39.413880+00:00"
+  "as_of": "2026-12-08",
+  "_cached_at": "2026-12-08T03:17:23.717981+00:00"
 }

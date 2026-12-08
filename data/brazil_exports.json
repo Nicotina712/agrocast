@@ -3,9 +3,9 @@
   "exported_ytd_mmt": 110.36,
   "pct_completed": 96.4,
   "yoy_pct": 5.3,
-  "weekly_pace_mmt": 2.252,
+  "weekly_pace_mmt": 2.207,
   "weeks_to_complete": 2.0,
-  "week_of_year": 49,
+  "week_of_year": 50,
   "signal": "NORMAL",
   "interpretation": "Brasil export\u00f3 110.4 MMT (96.4% de proyecci\u00f3n USDA 114.5 MMT). Pace en l\u00ednea con expectativas estacionales. YoY: +5.3%.",
   "data_source": "comexstat",
@@ -55,6 +55,6 @@
       "exported_tons": 3867030.0
     }
   ],
-  "as_of": "2026-12-04",
-  "_cached_at": "2026-12-04T21:45:50.917564+00:00"
+  "as_of": "2026-12-08",
+  "_cached_at": "2026-12-08T03:17:37.934345+00:00"
 }

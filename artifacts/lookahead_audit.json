@@ -1,92 +1,92 @@
 {
   "cutoffs": {
     "2023-12-31": {
-      "n_train": 1779,
-      "n_test": 724,
-      "auc": 0.5162,
-      "accuracy": 0.4903,
-      "p_mean": 0.4991,
-      "p_std": 0.3295,
-      "top1_share": 0.0499,
+      "n_train": 1777,
+      "n_test": 725,
+      "auc": 0.4853,
+      "accuracy": 0.4662,
+      "p_mean": 0.4996,
+      "p_std": 0.3383,
+      "top1_share": 0.0288,
       "top5_features": {
-        "cot_contrarian_score": 0.04989999905228615,
-        "ms_long_trend": 0.030400000512599945,
+        "Maize_lag7": 0.02879999950528145,
         "enso_oni": 0.025299999862909317,
-        "ms_short_trend": 0.024800000712275505,
-        "basis_seasonal_expected": 0.023900000378489494
+        "ms_long_trend": 0.025200000032782555,
+        "basis_seasonal_expected": 0.02370000071823597,
+        "insp_soy_zscore": 0.022099999710917473
       },
       "signal_dist": {
-        "BUY": 0.456,
-        "SELL": 0.402,
-        "HOLD": 0.142
+        "BUY": 0.469,
+        "SELL": 0.432,
+        "HOLD": 0.099
       }
     },
     "2024-12-31": {
-      "n_train": 2031,
-      "n_test": 472,
-      "auc": 0.5262,
-      "accuracy": 0.4746,
-      "p_mean": 0.2443,
-      "p_std": 0.2227,
-      "top1_share": 0.0396,
+      "n_train": 2029,
+      "n_test": 473,
+      "auc": 0.5596,
+      "accuracy": 0.4989,
+      "p_mean": 0.2612,
+      "p_std": 0.2271,
+      "top1_share": 0.0653,
       "top5_features": {
-        "enso_phase": 0.03959999978542328,
-        "enso_oni": 0.0272000003606081,
-        "ms_short_trend": 0.02329999953508377,
-        "ms_long_trend": 0.02199999988079071,
-        "SoybeanMeal": 0.021700000390410423
+        "enso_phase": 0.06530000269412994,
+        "ms_long_trend": 0.02669999934732914,
+        "enso_oni": 0.026399999856948853,
+        "ms_short_trend": 0.023099999874830246,
+        "insp_soy_4wk_avg": 0.023000000044703484
       },
       "signal_dist": {
-        "BUY": 0.114,
-        "SELL": 0.775,
-        "HOLD": 0.11
+        "BUY": 0.133,
+        "SELL": 0.755,
+        "HOLD": 0.112
       }
     },
     "2025-06-30": {
-      "n_train": 2154,
-      "n_test": 348,
-      "auc": 0.5223,
-      "accuracy": 0.5086,
-      "p_mean": 0.4525,
-      "p_std": 0.2714,
-      "top1_share": 0.0365,
+      "n_train": 2152,
+      "n_test": 349,
+      "auc": 0.5518,
+      "accuracy": 0.5043,
+      "p_mean": 0.4045,
+      "p_std": 0.2873,
+      "top1_share": 0.0261,
       "top5_features": {
-        "cot_contrarian_score": 0.0364999994635582,
-        "enso_oni": 0.02410000003874302,
-        "insp_soy_4wk_avg": 0.023000000044703484,
-        "Maize_lag7": 0.021900000050663948,
-        "SoybeanMeal": 0.02160000056028366
+        "Maize_lag7": 0.026100000366568565,
+        "enso_oni": 0.02590000070631504,
+        "insp_soy_4wk_avg": 0.025499999523162842,
+        "ms_long_trend": 0.024800000712275505,
+        "SoybeanMeal": 0.02070000022649765
       },
       "signal_dist": {
-        "BUY": 0.371,
-        "SELL": 0.529,
-        "HOLD": 0.101
+        "BUY": 0.324,
+        "SELL": 0.573,
+        "HOLD": 0.103
       }
     }
   },
   "global": {
-    "n_train": 2012,
-    "n_test": 490,
-    "auc": 0.5758,
-    "accuracy": 0.4673,
-    "p_mean": 0.2005,
-    "p_std": 0.1846,
-    "top1_share": 0.0466,
+    "n_train": 2011,
+    "n_test": 491,
+    "auc": 0.5462,
+    "accuracy": 0.4664,
+    "p_mean": 0.2083,
+    "p_std": 0.1999,
+    "top1_share": 0.0402,
     "top5_features": {
-      "enso_phase": 0.04659999907016754,
-      "enso_oni": 0.02930000051856041,
-      "ms_long_trend": 0.025599999353289604,
-      "ms_short_trend": 0.024399999529123306,
-      "wasde_bull_bias": 0.019899999722838402
+      "enso_phase": 0.04019999876618385,
+      "ms_long_trend": 0.031199999153614044,
+      "enso_oni": 0.027300000190734863,
+      "Maize_lag7": 0.023399999365210533,
+      "insp_soy_4wk_avg": 0.022700000554323196
     },
     "signal_dist": {
-      "BUY": 0.071,
-      "SELL": 0.861,
-      "HOLD": 0.067
+      "BUY": 0.092,
+      "SELL": 0.862,
+      "HOLD": 0.047
     }
   },
   "embargo_days": 18,
   "flags": [
-    "AUC m\u00ednimo 0.516 < 0.52 \u2192 posible overfit a cola del hist\u00f3rico"
+    "AUC m\u00ednimo 0.485 < 0.52 \u2192 posible overfit a cola del hist\u00f3rico"
   ]
 }
