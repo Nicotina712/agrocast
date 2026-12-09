@@ -5,7 +5,7 @@
       "name": "Intelligence Engine (5-Agent Debate)",
       "score": 0.0,
       "direction": "NEUTRO",
-      "detail": "Veredicto: HOLD \u00b7 Confianza: 50% \u00b7 Sizing: ?% (hace 77h)",
+      "detail": "Veredicto: HOLD \u00b7 Confianza: 50% \u00b7 Sizing: ?%",
       "weight": 0.35,
       "raw": {
         "verdict": "HOLD",
@@ -87,5 +87,5 @@
   "composite_raw": 0.213,
   "composite_signal": "BUY",
   "as_of": "2026-12-08",
-  "_cached_at": "2026-12-08T03:17:23.717981+00:00"
+  "_cached_at": "2026-12-09T00:27:20.814988+00:00"
 }
