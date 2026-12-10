@@ -1,44 +1,44 @@
 {
-  "timestamp": "2026-12-08T21:27:28.610835",
-  "current_price": 1264.5,
+  "timestamp": "2026-12-10T01:49:22.213570",
+  "current_price": 1276.25,
   "agents": {
     "bull": {
-      "error": "Bull Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChqCnnn6gKgVfayxTaxrE, path: /v1/messages, type: invalid_request_error)"
+      "error": "Bull Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChsSa21btybc6RiEdJTf6, path: /v1/messages, type: invalid_request_error)"
     },
     "bear": {
-      "error": "Bear Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChqCnoS38wYdmEY9c9Lvh, path: /v1/messages, type: invalid_request_error)"
+      "error": "Bear Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChsSa2pyBNX8dKMwmvbXg, path: /v1/messages, type: invalid_request_error)"
     },
     "risk": {
-      "error": "Risk Assessor failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChqCnotKedtjHqy2PKLJF, path: /v1/messages, type: invalid_request_error)"
+      "error": "Risk Assessor failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChsSa3SBD1ytqjY1envMA, path: /v1/messages, type: invalid_request_error)"
     },
     "technical": {
-      "error": "Technical Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChqCnpPq9BRq6VYp2VeLN, path: /v1/messages, type: invalid_request_error)"
+      "error": "Technical Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChsSa3vwZs5g4hWCYKXVL, path: /v1/messages, type: invalid_request_error)"
     }
   },
   "verdict": {
-    "error": "Fund Manager failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChqCnpvq4RPqPdhHggGtz, path: /v1/messages, type: invalid_request_error)"
+    "error": "Fund Manager failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChsSa4SwrY3ibvrxURGTo, path: /v1/messages, type: invalid_request_error)"
   },
   "context_summary": {
     "articles_analyzed": 30,
     "articles_escalated": 28,
-    "kb_documents_retrieved": 6,
+    "kb_documents_retrieved": 8,
     "bull_news": 3,
     "bear_news": 7,
     "technical_data_loaded": true
   },
-  "execution_time_seconds": 0.9,
+  "execution_time_seconds": 1.3,
   "from_cache": false,
   "pipeline": {
     "tier1_method": "vader_keywords",
     "tier1_articles": 30,
     "tier1_escalated": 28,
-    "rag_documents": 6,
-    "rag_query": "usda USDA’s preferred weapon vs New World screwworm has wings but isn’t a drone High-tech or hula hoop for soybean stand counts? usda argentina USDA begins trade mission to Argentina and Ecuador regim",
+    "rag_documents": 8,
+    "rag_query": "Precio del maíz en Rosario hoy 6 junio 2026 Precio de la Soja en Rosario hoy 6 junio 2026 Estudo analisa seguro rural em 7 países e traz dicas de modelos ao Brasil regime calm",
     "kb_stats": {
-      "total_documents": 2573,
+      "total_documents": 2572,
       "categories": {
         "shock_history": 1072,
-        "event_history": 1491,
+        "event_history": 1490,
         "cross_commodity": 1,
         "fundamentals": 2,
         "events": 1,
