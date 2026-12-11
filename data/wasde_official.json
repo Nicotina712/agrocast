@@ -1,37 +1,37 @@
 {
   "report_year": 2026,
   "marketing_year": "2026/27",
-  "report_date": "2026-11-10",
-  "released_at": "2026-11-10T17:00:00+00:00",
+  "report_date": "2026-12-08",
+  "released_at": "2026-12-08T17:00:00+00:00",
   "world": {
-    "production_mmt": 442.5,
-    "exports_mmt": 192.55,
-    "imports_mmt": 191.38,
-    "consumption_mmt": 442.8,
-    "ending_stocks_mmt": 123.5,
-    "beginning_stocks_mmt": 124.98
+    "production_mmt": 442.82,
+    "exports_mmt": 193.1,
+    "imports_mmt": 191.92,
+    "consumption_mmt": 442.69,
+    "ending_stocks_mmt": 124.06,
+    "beginning_stocks_mmt": 125.11
   },
   "argentina": {
     "production_mmt": 50.0,
     "exports_mmt": 6.75,
     "imports_mmt": 6.5,
     "consumption_mmt": 49.65,
-    "ending_stocks_mmt": 23.74,
-    "beginning_stocks_mmt": 23.64
+    "ending_stocks_mmt": 23.73,
+    "beginning_stocks_mmt": 23.63
   },
   "brazil": {
     "production_mmt": 186.0,
     "exports_mmt": 118.0,
-    "imports_mmt": 1.0,
+    "imports_mmt": 1.1,
     "consumption_mmt": 69.6,
-    "ending_stocks_mmt": 37.28,
+    "ending_stocks_mmt": 37.38,
     "beginning_stocks_mmt": 37.88
   },
   "usa": {
     "production_mmt": 124.48,
-    "exports_mmt": 46.81,
+    "exports_mmt": 47.35,
     "imports_mmt": 0.68,
-    "consumption_mmt": 78.76,
+    "consumption_mmt": 78.21,
     "ending_stocks_mmt": 8.17,
     "beginning_stocks_mmt": 8.58
   },
@@ -44,19 +44,19 @@
     "beginning_stocks_mmt": 44.36
   },
   "surprise": {
-    "score": 0.63,
-    "surprise_z": null,
-    "expected": 124.28,
-    "actual": 123.5,
+    "score": -0.45,
+    "surprise_z": -0.96,
+    "expected": 123.5,
+    "actual": 124.06,
     "direction": "NEUTRAL",
-    "n_history": 2
+    "n_history": 3
   },
-  "surprise_z": null,
+  "surprise_z": -0.96,
   "signal": "NEUTRAL",
-  "note": "Stocks globales en l\u00ednea con expectativas (sorpresa: +0.6%) \u2192 NEUTRAL.",
+  "note": "Stocks globales en l\u00ednea con expectativas (sorpresa: -0.5%) \u2192 NEUTRAL.",
   "data_source": "usda_psd_csv",
-  "history_n": 28,
-  "history_n_unique": 2,
-  "as_of": "2026-12-10T01:49:17.055160",
-  "_cached_at": "2026-12-10T04:49:17.055353+00:00"
+  "history_n": 29,
+  "history_n_unique": 3,
+  "as_of": "2026-12-11T03:53:51.013876",
+  "_cached_at": "2026-12-11T06:53:51.014447+00:00"
 }

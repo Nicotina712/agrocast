@@ -2,24 +2,24 @@
   "ok": true,
   "n_events": 1490,
   "date_range": [
-    "2017-03-09",
-    "2026-11-27"
+    "2017-03-10",
+    "2026-12-10"
   ],
   "event_types": {
-    "speculative_mom": 555,
+    "speculative_mom": 554,
     "oil_energy": 473,
-    "macro_fx": 452,
+    "macro_fx": 453,
     "mixed": 6,
     "weather": 3,
     "geopolitical": 1
   },
   "direction_dist": {
-    "bullish": 748,
-    "bearish": 736,
+    "bullish": 749,
+    "bearish": 735,
     "neutral": 6
   },
   "mean_narrative_strength": 0.664,
   "mean_fade_risk": 0.16,
-  "fade_rate_7d_pct": 38.5,
-  "as_of": "2026-12-10T01:49:02"
+  "fade_rate_7d_pct": 38.4,
+  "as_of": "2026-12-11T03:53:37"
 }

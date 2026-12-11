@@ -5,7 +5,7 @@
       "name": "Intelligence Engine (5-Agent Debate)",
       "score": 0.0,
       "direction": "NEUTRO",
-      "detail": "Veredicto: HOLD \u00b7 Confianza: 50% \u00b7 Sizing: ?% (hace 28h)",
+      "detail": "Veredicto: HOLD \u00b7 Confianza: 50% \u00b7 Sizing: ?% (hace 26h)",
       "weight": 0.35,
       "raw": {
         "verdict": "HOLD",
@@ -16,13 +16,13 @@
     },
     {
       "name": "Demanda China",
-      "score": 0.0,
-      "direction": "NEUTRO",
-      "detail": "Score demanda: 50/100 \u00b7 Crush: NEUTRAL \u00b7 Importaciones YoY: +1.8%",
+      "score": -0.4,
+      "direction": "BAJISTA",
+      "detail": "Score demanda: 30/100 \u00b7 Crush: NEGATIVO \u00b7 Importaciones YoY: +1.8%",
       "weight": 0.25,
       "raw": {
-        "demand_score": 50,
-        "crush_signal": "NEUTRAL"
+        "demand_score": 30,
+        "crush_signal": "NEGATIVO"
       }
     },
     {
@@ -40,11 +40,11 @@
       "name": "Modelo ML (XGBoost 14d)",
       "score": 1.0,
       "direction": "MUY ALCISTA",
-      "detail": "P(suba 14d): 87% \u00b7 Se\u00f1al: BUY \u00b7 Confianza: 74.5%",
+      "detail": "P(suba 14d): 91% \u00b7 Se\u00f1al: BUY \u00b7 Confianza: 81.8%",
       "weight": 0.2,
       "raw": {
-        "expected_return": 0.3727,
-        "confidence": 0.7453,
+        "expected_return": 0.4091,
+        "confidence": 0.8181,
         "signal": "BUY"
       }
     },
@@ -62,30 +62,30 @@
     },
     {
       "name": "Forecast 30d (Ridge+XGB Ensemble)",
-      "score": -0.019,
+      "score": -0.034,
       "direction": "NEUTRO",
-      "detail": "Precio objetivo: 1273.8 USc/bu \u00b7 Retorno: -0.2% (informativo, no pondera)",
+      "detail": "Precio objetivo: 1261.4 USc/bu \u00b7 Retorno: -0.3% (informativo, no pondera)",
       "weight": 0.0,
       "raw": {
-        "forecast": 1273.84,
-        "return_pct": -0.19
+        "forecast": 1261.43,
+        "return_pct": -0.34
       }
     },
     {
       "name": "Estacionalidad Hist\u00f3rica",
-      "score": 0.2,
+      "score": 0.204,
       "direction": "ALCISTA",
       "detail": "Dic: retorno hist\u00f3rico promedio +1.0% \u00b7 \u00b11\u03c3: [-3.2%, +5.2%]",
       "weight": 0.0,
       "raw": {
         "month": 12,
-        "avg_pct": 1.0
+        "avg_pct": 1.02
       }
     }
   ],
-  "composite_score": 61,
-  "composite_raw": 0.213,
-  "composite_signal": "BUY",
-  "as_of": "2026-12-10",
-  "_cached_at": "2026-12-10T04:49:04.685865+00:00"
+  "composite_score": 56,
+  "composite_raw": 0.113,
+  "composite_signal": "HOLD",
+  "as_of": "2026-12-11",
+  "_cached_at": "2026-12-11T06:53:38.683430+00:00"
 }

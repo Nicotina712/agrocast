@@ -232,5 +232,16 @@
     "world_exports": 192.55,
     "brazil_exports": 118.0,
     "argentina_exports": 6.75
+  },
+  {
+    "timestamp": "2026-12-11T03:53:51.012937",
+    "report_date": "2026-12-08",
+    "marketing_year": "2026/27",
+    "data_source": "usda_psd_csv",
+    "world_ending_stocks": 124.06,
+    "world_production": 442.82,
+    "world_exports": 193.1,
+    "brazil_exports": 118.0,
+    "argentina_exports": 6.75
   }
 ]

@@ -6,24 +6,24 @@
   "signals": {
     "vol_window": "vol_60d",
     "vol_now": 0.0094,
-    "vol_p33": 0.0105,
+    "vol_p33": 0.0104,
     "vol_p66": 0.0113,
     "news_velocity_7d": 1.0,
-    "iv_atm": 0.646,
-    "ma90_slope": 0.00362,
-    "price_vs_ma90": 0.021
+    "iv_atm": 0.0156,
+    "ma90_slope": 0.00445,
+    "price_vs_ma90": 0.0105
   },
-  "as_of": "2026-12-10T01:48:51",
+  "as_of": "2026-12-11T03:53:26",
   "hmm": {
     "ok": true,
     "n_states": 3,
     "lookback_days": 1440,
     "current_state": "low_vol",
-    "current_proba": 0.963,
+    "current_proba": 0.964,
     "state_probs": {
-      "low_vol": 0.963,
+      "low_vol": 0.964,
       "high_vol": 0.0,
-      "medium_vol": 0.037
+      "medium_vol": 0.036
     },
     "state_freq": {
       "low_vol": 1056,
