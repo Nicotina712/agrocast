@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "timestamp": "2026-12-11T03:53:47.890845",
+  "timestamp": "2026-12-12T03:51:35.836811",
   "from_cache": false,
   "current_state": {
     "basis_usd_ton": -39.44,
@@ -31,46 +31,46 @@
     "7d": {
       "horizon_days": 7,
       "current_basis": -39.44,
-      "expected_basis": -36.23,
-      "change_expected": 3.21,
+      "expected_basis": -36.08,
+      "change_expected": 3.36,
       "quantiles": {
-        "q10": -47.85,
-        "q25": -42.25,
-        "q50": -36.3,
-        "q75": -30.15,
-        "q90": -24.54
+        "q10": -47.36,
+        "q25": -41.89,
+        "q50": -36.02,
+        "q75": -30.26,
+        "q90": -24.86
       },
-      "prob_tighter_pct": 64.3,
+      "prob_tighter_pct": 65.5,
       "hedge_recommendation": "ESPERAR — basis se espera que mejore",
       "garch_daily_vol": 3.624
     },
     "15d": {
       "horizon_days": 15,
       "current_basis": -39.44,
-      "expected_basis": -32.43,
-      "change_expected": 7.01,
+      "expected_basis": -32.36,
+      "change_expected": 7.08,
       "quantiles": {
-        "q10": -49.68,
-        "q25": -41.46,
-        "q50": -32.5,
-        "q75": -23.39,
-        "q90": -15.06
+        "q10": -50.02,
+        "q25": -41.8,
+        "q50": -32.46,
+        "q75": -23.22,
+        "q90": -14.66
       },
-      "prob_tighter_pct": 70.2,
+      "prob_tighter_pct": 69.6,
       "hedge_recommendation": "ESPERAR — basis se espera que mejore",
       "garch_daily_vol": 3.624
     },
     "30d": {
       "horizon_days": 30,
       "current_basis": -39.44,
-      "expected_basis": -27.98,
-      "change_expected": 11.46,
+      "expected_basis": -28.18,
+      "change_expected": 11.26,
       "quantiles": {
-        "q10": -53.37,
-        "q25": -41.51,
-        "q50": -28.22,
-        "q75": -14.51,
-        "q90": -2.08
+        "q10": -52.96,
+        "q25": -41.42,
+        "q50": -28.15,
+        "q75": -14.67,
+        "q90": -3.17
       },
       "prob_tighter_pct": 71.7,
       "hedge_recommendation": "ESPERAR — basis se espera que mejore",

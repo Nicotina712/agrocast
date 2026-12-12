@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-11T06:53:57.808218",
+  "generated_at": "2026-12-12T06:51:44.506574",
   "today": "2026-12-11",
   "buckets": [
     {
@@ -42,9 +42,9 @@
   ],
   "regime_shift": {
     "p_buy_recent_90d": 0.519,
-    "p_buy_historical": 0.563,
-    "delta": -0.045,
-    "z_delta": -0.14
+    "p_buy_historical": 0.586,
+    "delta": -0.068,
+    "z_delta": -0.21
   },
   "health": "green"
 }
