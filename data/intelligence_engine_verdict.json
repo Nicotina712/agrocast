@@ -1,22 +1,22 @@
 {
-  "timestamp": "2026-12-12T03:51:42.347403",
-  "current_price": 1264.25,
+  "timestamp": "2026-12-15T08:10:53.120939",
+  "current_price": 1243.5,
   "agents": {
     "bull": {
-      "error": "Bull Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwPWv31jrZJV3BKjbZMF, path: /v1/messages, type: invalid_request_error)"
+      "error": "Bull Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3Qi1mzgz4MbHD7pSFHk, path: /v1/messages, type: invalid_request_error)"
     },
     "bear": {
-      "error": "Bear Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwPWvurS9YLRZck2NNYc, path: /v1/messages, type: invalid_request_error)"
+      "error": "Bear Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3Qi24MbRNjk9p9dsdAD, path: /v1/messages, type: invalid_request_error)"
     },
     "risk": {
-      "error": "Risk Assessor failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwPWwXZX8DNdkpS5zSix, path: /v1/messages, type: invalid_request_error)"
+      "error": "Risk Assessor failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3Qi2FX9bR5pQkJCK7u1, path: /v1/messages, type: invalid_request_error)"
     },
     "technical": {
-      "error": "Technical Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwPWx8XTUZPRwyTnuMEu, path: /v1/messages, type: invalid_request_error)"
+      "error": "Technical Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3Qi2SRwGyKA9ndZrmag, path: /v1/messages, type: invalid_request_error)"
     }
   },
   "verdict": {
-    "error": "Fund Manager failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwPWxmUJr93yWC6nfuLd, path: /v1/messages, type: invalid_request_error)"
+    "error": "Fund Manager failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3Qi2cqszEs1xqri4Xnx, path: /v1/messages, type: invalid_request_error)"
   },
   "context_summary": {
     "articles_analyzed": 30,
@@ -26,7 +26,7 @@
     "bear_news": 7,
     "technical_data_loaded": true
   },
-  "execution_time_seconds": 1.2,
+  "execution_time_seconds": 0.5,
   "from_cache": false,
   "pipeline": {
     "tier1_method": "vader_keywords",
@@ -35,10 +35,10 @@
     "rag_documents": 8,
     "rag_query": "Selloff continues in end-of-week trading usda USDA exports – Philippines buy soymeal, June 5, 2026 usda USDA’s preferred weapon vs New World screwworm has wings but isn’t a drone regime calm",
     "kb_stats": {
-      "total_documents": 2572,
+      "total_documents": 2573,
       "categories": {
         "shock_history": 1072,
-        "event_history": 1490,
+        "event_history": 1491,
         "cross_commodity": 1,
         "fundamentals": 2,
         "events": 1,
