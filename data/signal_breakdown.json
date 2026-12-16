@@ -27,13 +27,13 @@
     },
     {
       "name": "WASDE / Stocks Mundiales",
-      "score": 0.0,
+      "score": -0.045,
       "direction": "NEUTRO",
-      "detail": "Se\u00f1al WASDE: NEUTRAL \u00b7 Stocks finales: 122.4 MMT",
+      "detail": "Se\u00f1al WASDE: NEUTRAL \u00b7 Stocks finales: 124.1 MMT",
       "weight": 0.2,
       "raw": {
         "signal": "NEUTRAL",
-        "surprise_score": 0
+        "surprise_score": -0.45
       }
     },
     {
@@ -84,8 +84,8 @@
     }
   ],
   "composite_score": 55,
-  "composite_raw": 0.1,
+  "composite_raw": 0.091,
   "composite_signal": "HOLD",
   "as_of": "2026-12-16",
-  "_cached_at": "2026-12-16T06:52:08.346891+00:00"
+  "_cached_at": "2026-12-16T21:59:49.035374+00:00"
 }

@@ -1,13 +1,13 @@
 {
-  "usda_projection_mmt": 103.0,
+  "usda_projection_mmt": 114.5,
   "exported_ytd_mmt": 110.36,
-  "pct_completed": 107.1,
+  "pct_completed": 96.4,
   "yoy_pct": 5.3,
   "weekly_pace_mmt": 2.164,
-  "weeks_to_complete": null,
+  "weeks_to_complete": 2.0,
   "week_of_year": 51,
-  "signal": "RAPIDO",
-  "interpretation": "Brasil export\u00f3 110.4 MMT (107.1% de proyecci\u00f3n USDA 103.0 MMT). Pace adelantado \u2014 presi\u00f3n bajista sobre precios. YoY: +5.3%.",
+  "signal": "NORMAL",
+  "interpretation": "Brasil export\u00f3 110.4 MMT (96.4% de proyecci\u00f3n USDA 114.5 MMT). Pace en l\u00ednea con expectativas estacionales. YoY: +5.3%.",
   "data_source": "comexstat",
   "monthly_breakdown": [
     {
@@ -55,6 +55,6 @@
       "exported_tons": 3867030.0
     }
   ],
-  "as_of": "2026-12-15",
-  "_cached_at": "2026-12-15T11:08:51.388491+00:00"
+  "as_of": "2026-12-16",
+  "_cached_at": "2026-12-16T22:00:09.574563+00:00"
 }

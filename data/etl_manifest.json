@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:52:08",
+  "generated_at": "2026-12-16T18:59:49",
   "n_datasets": 12,
   "n_missing": 0,
   "by_layer": {
@@ -19,7 +19,7 @@
         ],
         "exists": true,
         "row_count": 2514,
-        "last_updated": "2026-12-16T03:50:27",
+        "last_updated": "2026-12-16T18:58:11",
         "size_kb": 298.7
       },
       {
@@ -36,7 +36,7 @@
         ],
         "exists": true,
         "row_count": 1975,
-        "last_updated": "2026-12-16T03:50:27",
+        "last_updated": "2026-12-16T18:58:11",
         "size_kb": 151.1
       },
       {
@@ -53,7 +53,7 @@
         ],
         "exists": true,
         "row_count": 571,
-        "last_updated": "2026-12-16T03:51:52",
+        "last_updated": "2026-12-16T18:58:11",
         "size_kb": 51.7
       },
       {
@@ -69,7 +69,7 @@
         ],
         "exists": true,
         "row_count": 26,
-        "last_updated": "2026-12-16T03:50:27",
+        "last_updated": "2026-12-16T18:58:11",
         "size_kb": 1.8
       },
       {
@@ -87,8 +87,8 @@
         ],
         "exists": true,
         "row_count": 1,
-        "last_updated": "2026-12-16T03:50:27",
-        "size_kb": 1.0
+        "last_updated": "2026-12-16T18:58:11",
+        "size_kb": 1.5
       },
       {
         "layer": "bronze",
@@ -105,7 +105,7 @@
         ],
         "exists": true,
         "row_count": 163,
-        "last_updated": "2026-12-16T03:51:55",
+        "last_updated": "2026-12-16T18:59:32",
         "size_kb": 13.9
       },
       {
@@ -123,7 +123,7 @@
         ],
         "exists": true,
         "row_count": 163,
-        "last_updated": "2026-12-16T03:51:56",
+        "last_updated": "2026-12-16T18:59:32",
         "size_kb": 12.9
       },
       {
@@ -140,7 +140,7 @@
         ],
         "exists": true,
         "row_count": 484,
-        "last_updated": "2026-12-16T03:50:27",
+        "last_updated": "2026-12-16T18:58:11",
         "size_kb": 30.1
       },
       {
@@ -157,7 +157,7 @@
         ],
         "exists": true,
         "row_count": 27915,
-        "last_updated": "2026-12-16T03:50:27",
+        "last_updated": "2026-12-16T18:58:11",
         "size_kb": 673.3
       },
       {
@@ -174,7 +174,7 @@
         ],
         "exists": true,
         "row_count": 24,
-        "last_updated": "2026-12-16T03:50:27",
+        "last_updated": "2026-12-16T18:58:11",
         "size_kb": 1.1
       }
     ],
@@ -200,7 +200,7 @@
         ],
         "exists": true,
         "row_count": 2514,
-        "last_updated": "2026-12-16T03:51:56",
+        "last_updated": "2026-12-16T18:59:33",
         "size_kb": 4683.2
       },
       {
@@ -219,7 +219,7 @@
         ],
         "exists": true,
         "row_count": 2514,
-        "last_updated": "2026-12-16T03:52:08",
+        "last_updated": "2026-12-16T18:59:48",
         "size_kb": 182.4
       }
     ]

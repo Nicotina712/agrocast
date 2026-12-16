@@ -1,17 +1,17 @@
 {
-  "imports_mmt_current": null,
-  "imports_mmt_prev": null,
-  "imports_yoy_pct": null,
-  "imports_zscore": null,
+  "imports_mmt_current": 115.0,
+  "imports_mmt_prev": 113.0,
+  "imports_yoy_pct": 1.8,
+  "imports_zscore": 1.31,
   "crush_margin": {
-    "margin_usd_bu": 1.112,
-    "margin_usd_ton": 40.85,
-    "margin_pct_rank_2y": 4.2,
-    "soy_price_usd_ton": 456.82,
-    "meal_price_usd_ton": 338.6,
-    "oil_price_usc_lb": 55.41,
+    "margin_usd_bu": 1.229,
+    "margin_usd_ton": 45.16,
+    "margin_pct_rank_2y": 16.7,
+    "soy_price_usd_ton": 453.6,
+    "meal_price_usd_ton": 334.2,
+    "oil_price_usc_lb": 56.56,
     "signal": "NEGATIVO",
-    "note": "Crush d\u00e9bil (1.11 USD/bu, percentil 4 de 2 a\u00f1os) \u2014 menos incentivo a importar soja."
+    "note": "Crush d\u00e9bil (1.23 USD/bu, percentil 17 de 2 a\u00f1os) \u2014 menos incentivo a importar soja."
   },
   "cny_usd": null,
   "cny_signal": null,
@@ -20,7 +20,48 @@
   "demand_signal": "DEBIL",
   "interpretation": "Se\u00f1ales de demanda china d\u00e9bil \u2014 m\u00e1rgenes de crush negativos o ca\u00edda de importaciones.",
   "data_source": "usda_fas_psd_csv",
-  "history": [],
-  "as_of": "2026-12-15",
-  "_cached_at": "2026-12-15T11:10:51.724216+00:00"
+  "history": [
+    {
+      "Market_Year": 2017,
+      "imports_mmt": 94.093
+    },
+    {
+      "Market_Year": 2018,
+      "imports_mmt": 82.537
+    },
+    {
+      "Market_Year": 2019,
+      "imports_mmt": 98.532
+    },
+    {
+      "Market_Year": 2020,
+      "imports_mmt": 99.74
+    },
+    {
+      "Market_Year": 2021,
+      "imports_mmt": 90.297
+    },
+    {
+      "Market_Year": 2022,
+      "imports_mmt": 104.5
+    },
+    {
+      "Market_Year": 2023,
+      "imports_mmt": 112.0
+    },
+    {
+      "Market_Year": 2024,
+      "imports_mmt": 108.0
+    },
+    {
+      "Market_Year": 2025,
+      "imports_mmt": 113.0
+    },
+    {
+      "Market_Year": 2026,
+      "imports_mmt": 115.0
+    }
+  ],
+  "as_of": "2026-12-16",
+  "_cached_at": "2026-12-16T22:00:10.158539+00:00"
 }
