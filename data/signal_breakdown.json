@@ -5,7 +5,7 @@
       "name": "Intelligence Engine (5-Agent Debate)",
       "score": 0.0,
       "direction": "NEUTRO",
-      "detail": "Veredicto: HOLD \u00b7 Confianza: 50% \u00b7 Sizing: ?% (hace 76h)",
+      "detail": "Veredicto: HOLD \u00b7 Confianza: 50% \u00b7 Sizing: ?%",
       "weight": 0.35,
       "raw": {
         "verdict": "HOLD",
@@ -18,7 +18,7 @@
       "name": "Demanda China",
       "score": -0.4,
       "direction": "BAJISTA",
-      "detail": "Score demanda: 30/100 \u00b7 Crush: NEGATIVO \u00b7 Importaciones YoY: +1.8%",
+      "detail": "Score demanda: 30/100 \u00b7 Crush: NEGATIVO",
       "weight": 0.25,
       "raw": {
         "demand_score": 30,
@@ -27,24 +27,24 @@
     },
     {
       "name": "WASDE / Stocks Mundiales",
-      "score": -0.045,
+      "score": 0.0,
       "direction": "NEUTRO",
-      "detail": "Se\u00f1al WASDE: NEUTRAL \u00b7 Stocks finales: 124.1 MMT",
+      "detail": "Se\u00f1al WASDE: NEUTRAL \u00b7 Stocks finales: 122.4 MMT",
       "weight": 0.2,
       "raw": {
         "signal": "NEUTRAL",
-        "surprise_score": -0.45
+        "surprise_score": 0
       }
     },
     {
       "name": "Modelo ML (XGBoost 14d)",
       "score": 1.0,
       "direction": "MUY ALCISTA",
-      "detail": "P(suba 14d): 90% \u00b7 Se\u00f1al: BUY \u00b7 Confianza: 79.0%",
+      "detail": "P(suba 14d): 91% \u00b7 Se\u00f1al: BUY \u00b7 Confianza: 81.5%",
       "weight": 0.2,
       "raw": {
-        "expected_return": 0.3952,
-        "confidence": 0.7903,
+        "expected_return": 0.4073,
+        "confidence": 0.8147,
         "signal": "BUY"
       }
     },
@@ -62,13 +62,13 @@
     },
     {
       "name": "Forecast 30d (Ridge+XGB Ensemble)",
-      "score": -0.046,
+      "score": -0.06,
       "direction": "NEUTRO",
-      "detail": "Precio objetivo: 1237.8 USc/bu \u00b7 Retorno: -0.5% (informativo, no pondera)",
+      "detail": "Precio objetivo: 1236.0 USc/bu \u00b7 Retorno: -0.6% (informativo, no pondera)",
       "weight": 0.0,
       "raw": {
-        "forecast": 1237.77,
-        "return_pct": -0.46
+        "forecast": 1236.04,
+        "return_pct": -0.6
       }
     },
     {
@@ -84,8 +84,8 @@
     }
   ],
   "composite_score": 55,
-  "composite_raw": 0.091,
+  "composite_raw": 0.1,
   "composite_signal": "HOLD",
-  "as_of": "2026-12-15",
-  "_cached_at": "2026-12-15T11:06:21.118921+00:00"
+  "as_of": "2026-12-16",
+  "_cached_at": "2026-12-16T06:52:08.346891+00:00"
 }

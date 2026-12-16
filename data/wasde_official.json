@@ -1,41 +1,62 @@
 {
   "report_year": 2026,
-  "marketing_year": "2025/26",
-  "report_date": "2026-04-10",
-  "released_at": "2026-04-10T17:00:00+00:00",
+  "marketing_year": "2026/27",
+  "report_date": "2026-12-08",
+  "released_at": "2026-12-08T17:00:00+00:00",
   "world": {
-    "production_mmt": 422.0,
-    "exports_mmt": 175.0,
-    "consumption_mmt": 328.0,
-    "ending_stocks_mmt": 122.4
+    "production_mmt": 442.82,
+    "exports_mmt": 193.1,
+    "imports_mmt": 191.92,
+    "consumption_mmt": 442.69,
+    "ending_stocks_mmt": 124.06,
+    "beginning_stocks_mmt": 125.11
   },
   "argentina": {
-    "production_mmt": 49.0,
-    "exports_mmt": 5.0
+    "production_mmt": 50.0,
+    "exports_mmt": 6.75,
+    "imports_mmt": 6.5,
+    "consumption_mmt": 49.65,
+    "ending_stocks_mmt": 23.73,
+    "beginning_stocks_mmt": 23.63
   },
   "brazil": {
-    "production_mmt": 169.0,
-    "exports_mmt": 103.0
+    "production_mmt": 186.0,
+    "exports_mmt": 118.0,
+    "imports_mmt": 1.1,
+    "consumption_mmt": 69.6,
+    "ending_stocks_mmt": 37.38,
+    "beginning_stocks_mmt": 37.88
   },
   "usa": {
-    "production_mmt": 120.7,
-    "exports_mmt": 54.4
+    "production_mmt": 124.48,
+    "exports_mmt": 47.35,
+    "imports_mmt": 0.68,
+    "consumption_mmt": 78.21,
+    "ending_stocks_mmt": 8.17,
+    "beginning_stocks_mmt": 8.58
   },
   "china": {
-    "imports_mmt": 109.0
+    "production_mmt": 21.0,
+    "exports_mmt": 0.1,
+    "imports_mmt": 115.0,
+    "consumption_mmt": 136.0,
+    "ending_stocks_mmt": 44.26,
+    "beginning_stocks_mmt": 44.36
   },
   "surprise": {
-    "score": null,
-    "expected": null,
+    "score": -0.45,
+    "surprise_z": -0.96,
+    "expected": 123.5,
+    "actual": 124.06,
     "direction": "NEUTRAL",
-    "n_history": 0
+    "n_history": 3
   },
-  "surprise_z": null,
+  "surprise_z": -0.96,
   "signal": "NEUTRAL",
-  "note": "Estimaci\u00f3n MY 2025/26: 122.4 MMT ending stocks mundiales. Acumulando historial (0 reportes \u00fanicos, necesita 2 m\u00e1s).",
-  "data_source": "static_estimates",
-  "history_n": 30,
-  "history_n_unique": 0,
-  "as_of": "2026-12-15T08:07:49.508610",
-  "_cached_at": "2026-12-15T11:07:49.508659+00:00"
+  "note": "Stocks globales en l\u00ednea con expectativas (sorpresa: -0.5%) \u2192 NEUTRAL.",
+  "data_source": "usda_psd_csv",
+  "history_n": 31,
+  "history_n_unique": 3,
+  "as_of": "2026-12-16T03:52:16.874251",
+  "_cached_at": "2026-12-16T06:52:16.874442+00:00"
 }

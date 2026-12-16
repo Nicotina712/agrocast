@@ -24,9 +24,9 @@
     "2024-12-31": {
       "n_train": 2023,
       "n_test": 479,
-      "auc": 0.5385,
+      "auc": 0.5387,
       "accuracy": 0.476,
-      "p_mean": 0.2572,
+      "p_mean": 0.2573,
       "p_std": 0.2298,
       "top1_share": 0.0298,
       "top5_features": {
@@ -45,10 +45,10 @@
     "2025-06-30": {
       "n_train": 2146,
       "n_test": 355,
-      "auc": 0.5325,
+      "auc": 0.5322,
       "accuracy": 0.5099,
-      "p_mean": 0.4529,
-      "p_std": 0.2809,
+      "p_mean": 0.4527,
+      "p_std": 0.281,
       "top1_share": 0.0279,
       "top5_features": {
         "enso_oni": 0.027899999171495438,
@@ -67,9 +67,9 @@
   "global": {
     "n_train": 2011,
     "n_test": 492,
-    "auc": 0.544,
+    "auc": 0.5439,
     "accuracy": 0.4959,
-    "p_mean": 0.2508,
+    "p_mean": 0.2507,
     "p_std": 0.2228,
     "top1_share": 0.0298,
     "top5_features": {

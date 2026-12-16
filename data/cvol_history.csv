@@ -161,3 +161,4 @@ Date,front_symbol,front_settle,atm_strike,iv_atm,iv_call,iv_put,source
 2026-12-11,SOYB (proxy ZS=F),1265.75,26.0,0.0156,0.0,0.0313,yahoo_options:SOYB
 2026-12-12,SOYB (proxy ZS=F),1264.25,26.0,1.3828,1.3379,1.4277,yahoo_options:SOYB
 2026-12-15,SOYB (proxy ZS=F),1243.75,26.0,0.0078,0.0,0.0156,yahoo_options:SOYB
+2026-12-16,SOYB (proxy ZS=F),1245.0,25.0,0.0625,0.0,0.125,yahoo_options:SOYB

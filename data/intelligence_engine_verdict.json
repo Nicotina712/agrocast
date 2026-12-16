@@ -1,22 +1,22 @@
 {
-  "timestamp": "2026-12-15T08:10:53.120939",
-  "current_price": 1243.5,
+  "timestamp": "2026-12-16T03:52:18.842093",
+  "current_price": 1245.0,
   "agents": {
     "bull": {
-      "error": "Bull Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3Qi1mzgz4MbHD7pSFHk, path: /v1/messages, type: invalid_request_error)"
+      "error": "Bull Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4xoHXegJx7HMt9iSUHi, path: /v1/messages, type: invalid_request_error)"
     },
     "bear": {
-      "error": "Bear Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3Qi24MbRNjk9p9dsdAD, path: /v1/messages, type: invalid_request_error)"
+      "error": "Bear Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4xoJ1RdEoqZ9PKoBbQM, path: /v1/messages, type: invalid_request_error)"
     },
     "risk": {
-      "error": "Risk Assessor failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3Qi2FX9bR5pQkJCK7u1, path: /v1/messages, type: invalid_request_error)"
+      "error": "Risk Assessor failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4xoJPjkFYuoqgRi7av9, path: /v1/messages, type: invalid_request_error)"
     },
     "technical": {
-      "error": "Technical Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3Qi2SRwGyKA9ndZrmag, path: /v1/messages, type: invalid_request_error)"
+      "error": "Technical Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4xoK5RA8Y6dp2J6m7MH, path: /v1/messages, type: invalid_request_error)"
     }
   },
   "verdict": {
-    "error": "Fund Manager failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci3Qi2cqszEs1xqri4Xnx, path: /v1/messages, type: invalid_request_error)"
+    "error": "Fund Manager failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci4xoKTVHAf7eW8HkiJjY, path: /v1/messages, type: invalid_request_error)"
   },
   "context_summary": {
     "articles_analyzed": 30,
@@ -26,7 +26,7 @@
     "bear_news": 7,
     "technical_data_loaded": true
   },
-  "execution_time_seconds": 0.5,
+  "execution_time_seconds": 0.9,
   "from_cache": false,
   "pipeline": {
     "tier1_method": "vader_keywords",

@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "generated_at": "2026-12-15T11:10:54.688613",
+  "generated_at": "2026-12-16T06:52:20.553038",
   "today": "2026-12-15",
   "buckets": [
     {
@@ -22,8 +22,8 @@
       "auc": 99.3,
       "signal_dist": {
         "BUY": 31,
-        "SELL": 6,
-        "HOLD": 5
+        "SELL": 7,
+        "HOLD": 4
       },
       "status": "ok"
     },
@@ -34,17 +34,17 @@
       "auc": 99.8,
       "signal_dist": {
         "BUY": 31,
-        "SELL": 28,
-        "HOLD": 5
+        "SELL": 29,
+        "HOLD": 4
       },
       "status": "ok"
     }
   ],
   "regime_shift": {
-    "p_buy_recent_90d": 0.534,
+    "p_buy_recent_90d": 0.54,
     "p_buy_historical": 0.56,
-    "delta": -0.026,
-    "z_delta": -0.08
+    "delta": -0.02,
+    "z_delta": -0.06
   },
   "health": "green"
 }
