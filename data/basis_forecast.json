@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "timestamp": "2026-12-16T19:00:03.870490",
+  "timestamp": "2026-12-17T15:46:48.477450",
   "from_cache": false,
   "current_state": {
     "basis_usd_ton": -52.27,
@@ -31,48 +31,48 @@
     "7d": {
       "horizon_days": 7,
       "current_basis": -52.27,
-      "expected_basis": -47.09,
-      "change_expected": 5.18,
+      "expected_basis": -46.91,
+      "change_expected": 5.36,
       "quantiles": {
-        "q10": -59.99,
-        "q25": -54.17,
-        "q50": -47.24,
-        "q75": -40.14,
-        "q90": -34.14
+        "q10": -59.48,
+        "q25": -53.46,
+        "q50": -47.08,
+        "q75": -40.34,
+        "q90": -34.11
       },
-      "prob_tighter_pct": 68.9,
+      "prob_tighter_pct": 70.8,
       "hedge_recommendation": "ESPERAR — basis se espera que mejore",
       "garch_daily_vol": 4.1
     },
     "15d": {
       "horizon_days": 15,
       "current_basis": -52.27,
-      "expected_basis": -40.78,
-      "change_expected": 11.49,
+      "expected_basis": -40.49,
+      "change_expected": 11.78,
       "quantiles": {
-        "q10": -60.28,
-        "q25": -51.39,
-        "q50": -40.98,
-        "q75": -30.57,
-        "q90": -20.79
+        "q10": -60.39,
+        "q25": -50.66,
+        "q50": -40.41,
+        "q75": -30.07,
+        "q90": -21.07
       },
-      "prob_tighter_pct": 76.8,
+      "prob_tighter_pct": 78.1,
       "hedge_recommendation": "ESPERAR — basis se espera que mejore",
       "garch_daily_vol": 4.1
     },
     "30d": {
       "horizon_days": 30,
       "current_basis": -52.27,
-      "expected_basis": -33.39,
-      "change_expected": 18.88,
+      "expected_basis": -33.61,
+      "change_expected": 18.66,
       "quantiles": {
-        "q10": -61.08,
-        "q25": -48.35,
-        "q50": -33.59,
-        "q75": -18.31,
-        "q90": -5.47
+        "q10": -62.42,
+        "q25": -48.69,
+        "q50": -33.35,
+        "q75": -18.8,
+        "q90": -5.12
       },
-      "prob_tighter_pct": 80.8,
+      "prob_tighter_pct": 79.6,
       "hedge_recommendation": "ESPERAR — basis se espera que mejore",
       "garch_daily_vol": 4.1
     }

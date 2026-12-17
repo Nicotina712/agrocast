@@ -1,50 +1,50 @@
 {
   "ok": true,
-  "generated_at": "2026-12-16T22:00:14.613384",
-  "today": "2026-12-15",
+  "generated_at": "2026-12-17T18:46:54.766134",
+  "today": "2026-12-17",
   "buckets": [
     {
       "window_days": 30,
-      "n": 21,
-      "accuracy": 100.0,
-      "auc": null,
+      "n": 22,
+      "accuracy": 95.5,
+      "auc": 99.0,
       "signal_dist": {
-        "BUY": 21,
-        "SELL": 0,
-        "HOLD": 0
+        "SELL": 15,
+        "BUY": 5,
+        "HOLD": 2
       },
       "status": "ok"
     },
     {
       "window_days": 60,
-      "n": 42,
-      "accuracy": 97.6,
-      "auc": 99.3,
+      "n": 43,
+      "accuracy": 93.0,
+      "auc": 99.6,
       "signal_dist": {
-        "BUY": 31,
-        "SELL": 7,
-        "HOLD": 4
+        "SELL": 21,
+        "BUY": 16,
+        "HOLD": 6
       },
       "status": "ok"
     },
     {
       "window_days": 90,
       "n": 64,
-      "accuracy": 98.4,
+      "accuracy": 95.3,
       "auc": 99.8,
       "signal_dist": {
-        "BUY": 31,
-        "SELL": 29,
-        "HOLD": 4
+        "SELL": 42,
+        "BUY": 16,
+        "HOLD": 6
       },
       "status": "ok"
     }
   ],
   "regime_shift": {
-    "p_buy_recent_90d": 0.54,
-    "p_buy_historical": 0.56,
-    "delta": -0.02,
-    "z_delta": -0.06
+    "p_buy_recent_90d": 0.341,
+    "p_buy_historical": 0.569,
+    "delta": -0.228,
+    "z_delta": -0.72
   },
   "health": "green"
 }
