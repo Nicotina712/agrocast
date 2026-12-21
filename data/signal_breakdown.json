@@ -5,7 +5,7 @@
       "name": "Intelligence Engine (5-Agent Debate)",
       "score": 0.0,
       "direction": "NEUTRO",
-      "detail": "Veredicto: HOLD \u00b7 Confianza: 50% \u00b7 Sizing: ?%",
+      "detail": "Veredicto: HOLD \u00b7 Confianza: 50% \u00b7 Sizing: ?% (hace 75h)",
       "weight": 0.35,
       "raw": {
         "verdict": "HOLD",
@@ -38,14 +38,14 @@
     },
     {
       "name": "Modelo ML (XGBoost 14d)",
-      "score": -1.0,
-      "direction": "MUY BAJISTA",
-      "detail": "P(suba 14d): 18% \u00b7 Se\u00f1al: HOLD \u00b7 Confianza: 64.0%",
+      "score": 1.0,
+      "direction": "MUY ALCISTA",
+      "detail": "P(suba 14d): 90% \u00b7 Se\u00f1al: BUY \u00b7 Confianza: 80.6%",
       "weight": 0.2,
       "raw": {
-        "expected_return": -0.3198,
-        "confidence": 0.6395,
-        "signal": "HOLD"
+        "expected_return": 0.403,
+        "confidence": 0.8059,
+        "signal": "BUY"
       }
     },
     {
@@ -62,30 +62,30 @@
     },
     {
       "name": "Forecast 30d (Ridge+XGB Ensemble)",
-      "score": -0.108,
+      "score": -0.021,
       "direction": "NEUTRO",
-      "detail": "Precio objetivo: 1238.7 USc/bu \u00b7 Retorno: -1.1% (informativo, no pondera)",
+      "detail": "Precio objetivo: 1290.1 USc/bu \u00b7 Retorno: -0.2% (informativo, no pondera)",
       "weight": 0.0,
       "raw": {
-        "forecast": 1238.67,
-        "return_pct": -1.08
+        "forecast": 1290.09,
+        "return_pct": -0.21
       }
     },
     {
       "name": "Estacionalidad Hist\u00f3rica",
-      "score": 0.206,
+      "score": 0.216,
       "direction": "ALCISTA",
-      "detail": "Dic: retorno hist\u00f3rico promedio +1.0% \u00b7 \u00b11\u03c3: [-3.1%, +5.2%]",
+      "detail": "Dic: retorno hist\u00f3rico promedio +1.1% \u00b7 \u00b11\u03c3: [-3.1%, +5.2%]",
       "weight": 0.0,
       "raw": {
         "month": 12,
-        "avg_pct": 1.03
+        "avg_pct": 1.08
       }
     }
   ],
-  "composite_score": 35,
-  "composite_raw": -0.309,
-  "composite_signal": "SELL",
-  "as_of": "2026-12-18",
-  "_cached_at": "2026-12-18T18:32:10.145705+00:00"
+  "composite_score": 55,
+  "composite_raw": 0.091,
+  "composite_signal": "HOLD",
+  "as_of": "2026-12-21",
+  "_cached_at": "2026-12-21T21:55:10.677000+00:00"
 }

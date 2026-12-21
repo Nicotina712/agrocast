@@ -1,21 +1,50 @@
 {
-  "as_of": "2026-12-18T15:32:09",
+  "as_of": "2026-12-21T18:55:09",
   "current": {
     "ok": true,
-    "is_shock": false,
-    "is_near_shock": false,
-    "ret_5d_pct": -1.55,
-    "ret_10d_pct": -0.77,
+    "is_shock": true,
+    "is_strong_shock": false,
+    "is_near_shock": true,
+    "shock_type": "oil_driven",
+    "shock_direction": "up",
+    "window_active": "5d",
+    "ret_5d_pct": 3.09,
+    "ret_10d_pct": 3.03,
+    "oil_5d_pct": 5.56,
+    "oil_10d_pct": 0.29,
+    "soyoil_5d_pct": 6.51,
+    "soyoil_10d_pct": 3.11,
     "thr_spike_5d_pct": 4.61,
     "thr_spike_10d_pct": 6.82,
     "thr_drop_5d_pct": -4.09,
     "thr_drop_10d_pct": -6.09,
     "thr_near_spike_5d_pct": 2.76,
-    "thr_near_spike_10d_pct": 3.86
+    "thr_near_spike_10d_pct": 3.86,
+    "shock_date": "2026-12-21",
+    "shock_price": 1292.75,
+    "ret_active_pct": 3.09,
+    "oil_active_pct": 5.56
   },
-  "analogs_found": 0,
+  "analogs_found": 31,
+  "analog_stats": {
+    "n": 31,
+    "ret_30d_q25_pct": -3.8149999999999995,
+    "ret_30d_med_pct": -0.33,
+    "ret_30d_q75_pct": 4.69,
+    "peak_day_med": 3,
+    "peak_day_q25": 1,
+    "peak_day_q75": 15,
+    "peak_gain_med_pct": 4.85,
+    "half_fade_med": 6,
+    "survived_30d_pct": 48.38709677419355,
+    "confidence": "high"
+  },
   "recommendation": {
-    "action": "NO_SHOCK",
-    "message": "Sin shock activo. Use el modelo regular."
+    "action": "INFO_AMBIGUOUS",
+    "advisory": "info_only",
+    "message": "Shock alcista detectado con 31 an\u00e1logos hist\u00f3ricos. Peak t\u00edpico: d\u00eda 3 post-shock (rango Q25-Q75: d\u00eda 1-15, ganancia mediana +4.8%). Retorno mediano a 30d: -0.3% (banda Q25-Q75: -3.8% a +4.7%). Sobrevive 30d: 48% de los casos.",
+    "tactical": "An\u00e1logos con outcomes mixtos. La se\u00f1al no es lo suficientemente clara para ning\u00fan tipo de acci\u00f3n direccional.",
+    "confidence": "high",
+    "note": "Backtest 2016-2026 (N=971): acciones direccionales basadas en an\u00e1logos pierden vs always-sell con p<0.0001. Este panel es informativo, no decisor."
   }
 }

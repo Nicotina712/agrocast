@@ -1,44 +1,44 @@
 {
-  "timestamp": "2026-12-18T15:32:27.192909",
-  "current_price": 1271.75,
+  "timestamp": "2026-12-21T18:55:31.710741",
+  "current_price": 1293.75,
   "agents": {
     "bull": {
-      "error": "Bull Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9foiyPVnhzSJxijZ4qm, path: /v1/messages, type: invalid_request_error)"
+      "error": "Bull Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiFcieBgugTgsPj53D7Ex, path: /v1/messages, type: invalid_request_error)"
     },
     "bear": {
-      "error": "Bear Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9foje5LbkfUWat8Kvv2, path: /v1/messages, type: invalid_request_error)"
+      "error": "Bear Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiFcieqdQZmZ1K4Z8r8Ej, path: /v1/messages, type: invalid_request_error)"
     },
     "risk": {
-      "error": "Risk Assessor failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9fokDYonQpvGS2WYD9f, path: /v1/messages, type: invalid_request_error)"
+      "error": "Risk Assessor failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiFcifb2D4HQKjRMW91Ea, path: /v1/messages, type: invalid_request_error)"
     },
     "technical": {
-      "error": "Technical Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9fokjoWzDpSXsmhxB33, path: /v1/messages, type: invalid_request_error)"
+      "error": "Technical Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiFcig5HwfLcVmxxpQCaM, path: /v1/messages, type: invalid_request_error)"
     }
   },
   "verdict": {
-    "error": "Fund Manager failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci9fomJHWvFt4Z4RGqH4E, path: /v1/messages, type: invalid_request_error)"
+    "error": "Fund Manager failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiFcigjV29fBntzYF64Tc, path: /v1/messages, type: invalid_request_error)"
   },
   "context_summary": {
     "articles_analyzed": 30,
-    "articles_escalated": 24,
+    "articles_escalated": 27,
     "kb_documents_retrieved": 8,
-    "bull_news": 3,
+    "bull_news": 1,
     "bear_news": 9,
     "technical_data_loaded": true
   },
-  "execution_time_seconds": 1.1,
+  "execution_time_seconds": 1.2,
   "from_cache": false,
   "pipeline": {
     "tier1_method": "vader_keywords",
     "tier1_articles": 30,
-    "tier1_escalated": 24,
+    "tier1_escalated": 27,
     "rag_documents": 8,
-    "rag_query": "Poultry industry to cut production by 25% with immediate effect to offset input  Soybeans Popping Back Higher on Wednesday Soybeans Fall on Tuesday, as Traders Look Past Weaker Ratings for Wetter Fore",
+    "rag_query": "Precio del maíz en Rosario hoy 6 junio 2026 Precio de la Soja en Rosario hoy 6 junio 2026 Estudo analisa seguro rural em 7 países e traz dicas de modelos ao Brasil regime calm",
     "kb_stats": {
-      "total_documents": 2575,
+      "total_documents": 2588,
       "categories": {
-        "shock_history": 1072,
-        "event_history": 1493,
+        "shock_history": 1082,
+        "event_history": 1496,
         "cross_commodity": 1,
         "fundamentals": 2,
         "events": 1,
