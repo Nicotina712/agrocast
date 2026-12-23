@@ -40,11 +40,11 @@
       "name": "Modelo ML (XGBoost 14d)",
       "score": 1.0,
       "direction": "MUY ALCISTA",
-      "detail": "P(suba 14d): 93% \u00b7 Se\u00f1al: BUY \u00b7 Confianza: 85.9%",
+      "detail": "P(suba 14d): 90% \u00b7 Se\u00f1al: BUY \u00b7 Confianza: 80.8%",
       "weight": 0.2,
       "raw": {
-        "expected_return": 0.4294,
-        "confidence": 0.8588,
+        "expected_return": 0.404,
+        "confidence": 0.808,
         "signal": "BUY"
       }
     },
@@ -62,30 +62,30 @@
     },
     {
       "name": "Forecast 30d (Ridge+XGB Ensemble)",
-      "score": -0.05,
+      "score": 0.025,
       "direction": "NEUTRO",
-      "detail": "Precio objetivo: 1286.3 USc/bu \u00b7 Retorno: -0.5% (informativo, no pondera)",
+      "detail": "Precio objetivo: 1287.2 USc/bu \u00b7 Retorno: +0.2% (informativo, no pondera)",
       "weight": 0.0,
       "raw": {
-        "forecast": 1286.3,
-        "return_pct": -0.5
+        "forecast": 1287.16,
+        "return_pct": 0.25
       }
     },
     {
       "name": "Estacionalidad Hist\u00f3rica",
-      "score": 0.216,
+      "score": 0.222,
       "direction": "ALCISTA",
-      "detail": "Dic: retorno hist\u00f3rico promedio +1.1% \u00b7 \u00b11\u03c3: [-3.1%, +5.2%]",
+      "detail": "Dic: retorno hist\u00f3rico promedio +1.1% \u00b7 \u00b11\u03c3: [-3.0%, +5.3%]",
       "weight": 0.0,
       "raw": {
         "month": 12,
-        "avg_pct": 1.08
+        "avg_pct": 1.11
       }
     }
   ],
   "composite_score": 55,
   "composite_raw": 0.091,
   "composite_signal": "HOLD",
-  "as_of": "2026-12-22",
-  "_cached_at": "2026-12-22T20:07:00.832606+00:00"
+  "as_of": "2026-12-23",
+  "_cached_at": "2026-12-23T19:45:51.531235+00:00"
 }
