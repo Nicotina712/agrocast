@@ -1,16 +1,16 @@
 {
-  "fob_usd_ton": 420.0,
-  "cbot_usd_ton": 462.97,
-  "basis_usd_ton": -42.97,
-  "basis_zscore": -4.16,
-  "basis_pct_rank": 0.5,
-  "basis_5yr_avg": -23.14,
-  "interpretation": "Basis muy amplio (-43.0 USD/ton) \u2014 descuento excepcional, mercado presionado.",
+  "fob_usd_ton": 417.0,
+  "cbot_usd_ton": 469.96,
+  "basis_usd_ton": -52.96,
+  "basis_zscore": -6.2,
+  "basis_pct_rank": 0.0,
+  "basis_5yr_avg": -23.16,
+  "interpretation": "Basis muy amplio (-53.0 USD/ton) \u2014 descuento excepcional, mercado presionado.",
   "source": "revista_verde",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-25",
   "cbot_note": "CBOT ref from Revista Verde (front month USD/ton)",
-  "rv_date": "22/12/2026",
+  "rv_date": "24/12/2026",
   "rv_campaign": "2026/2027",
   "signal": "MUY_DESFAVORABLE",
-  "_cached_at": "2026-12-23T19:45:59.494374+00:00"
+  "_cached_at": "2026-12-25T19:31:55.703294+00:00"
 }

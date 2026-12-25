@@ -1,152 +1,152 @@
 {
   "ok": true,
-  "as_of": "2026-12-24T16:44:23",
+  "as_of": "2026-12-25T16:31:45",
   "forecast": {
     "ok": true,
-    "as_of": "2026-12-23",
-    "price_usd_ton": 471.79,
+    "as_of": "2026-12-24",
+    "price_usd_ton": 469.95,
     "event_active": false,
-    "event_type": "speculative_mom",
-    "event_direction": "bullish",
-    "narrative_strength": 0.422,
-    "fade_risk": 0.113,
+    "event_type": "macro_fx",
+    "event_direction": "bearish",
+    "narrative_strength": 0.318,
+    "fade_risk": 0.0,
     "forecasts": {
       "1d": {
         "available": true,
         "n_samples": 20,
         "range_pct": {
-          "q10": -0.903,
-          "q25": -0.175,
+          "q10": -0.813,
+          "q25": -0.058,
           "median": 0.144,
-          "q75": 0.569,
+          "q75": 1.214,
           "q90": 1.789
         },
-        "mean_pct": 0.266,
-        "std_pct": 0.882,
-        "p_up": 0.6,
-        "p_down": 0.4,
-        "direction": "neutral",
-        "confidence": "low",
+        "mean_pct": 0.432,
+        "std_pct": 0.895,
+        "p_up": 0.7,
+        "p_down": 0.3,
+        "direction": "bullish",
+        "confidence": "medium",
         "usd_ton": {
-          "q10": -4.26,
-          "q25": -0.82,
+          "q10": -3.82,
+          "q25": -0.27,
           "median": 0.68,
-          "q75": 2.68,
-          "q90": 8.44,
-          "mean": 1.25
+          "q75": 5.71,
+          "q90": 8.41,
+          "mean": 2.03
         },
         "type_filtered": {
-          "n_samples": 554,
-          "mean_pct": 0.02,
-          "std_pct": 1.005,
-          "p_up": 0.513,
-          "q10": -1.241,
-          "q90": 1.366
+          "n_samples": 454,
+          "mean_pct": 0.017,
+          "std_pct": 0.897,
+          "p_up": 0.504,
+          "q10": -1.086,
+          "q90": 1.246
         }
       },
       "7d": {
         "available": true,
         "n_samples": 20,
         "range_pct": {
-          "q10": -2.449,
-          "q25": -1.554,
-          "median": -0.154,
-          "q75": 1.928,
-          "q90": 4.455
+          "q10": -2.54,
+          "q25": -1.585,
+          "median": -0.17,
+          "q75": 1.134,
+          "q90": 3.971
         },
-        "mean_pct": 0.392,
-        "std_pct": 2.701,
+        "mean_pct": -0.135,
+        "std_pct": 2.787,
         "p_up": 0.4,
         "p_down": 0.6,
         "direction": "neutral",
         "confidence": "low",
         "usd_ton": {
-          "q10": -11.55,
-          "q25": -7.33,
-          "median": -0.73,
-          "q75": 9.09,
-          "q90": 21.02,
-          "mean": 1.85
+          "q10": -11.94,
+          "q25": -7.45,
+          "median": -0.8,
+          "q75": 5.33,
+          "q90": 18.66,
+          "mean": -0.63
         },
         "type_filtered": {
-          "n_samples": 554,
-          "mean_pct": 0.229,
-          "std_pct": 3.834,
-          "p_up": 0.543,
-          "q10": -4.517,
-          "q90": 4.899
+          "n_samples": 454,
+          "mean_pct": 0.136,
+          "std_pct": 3.276,
+          "p_up": 0.533,
+          "q10": -3.794,
+          "q90": 4.21
         }
       },
       "15d": {
         "available": true,
-        "n_samples": 20,
+        "n_samples": 19,
         "range_pct": {
-          "q10": -6.791,
-          "q25": -4.611,
-          "median": -1.312,
-          "q75": 1.02,
-          "q90": 2.785
+          "q10": -7.082,
+          "q25": -6.609,
+          "median": -2.876,
+          "q75": 0.738,
+          "q90": 2.626
         },
-        "mean_pct": -1.257,
-        "std_pct": 4.377,
-        "p_up": 0.4,
-        "p_down": 0.6,
-        "direction": "neutral",
-        "confidence": "low",
+        "mean_pct": -2.186,
+        "std_pct": 4.775,
+        "p_up": 0.316,
+        "p_down": 0.684,
+        "direction": "bearish",
+        "confidence": "medium",
         "usd_ton": {
-          "q10": -32.04,
-          "q25": -21.75,
-          "median": -6.19,
-          "q75": 4.81,
-          "q90": 13.14,
-          "mean": -5.93
+          "q10": -33.28,
+          "q25": -31.06,
+          "median": -13.52,
+          "q75": 3.47,
+          "q90": 12.34,
+          "mean": -10.27
         },
         "type_filtered": {
-          "n_samples": 554,
-          "mean_pct": 0.427,
-          "std_pct": 5.289,
-          "p_up": 0.518,
-          "q10": -6.194,
-          "q90": 6.731
+          "n_samples": 451,
+          "mean_pct": 0.373,
+          "std_pct": 4.497,
+          "p_up": 0.525,
+          "q10": -4.913,
+          "q90": 6.415
         }
       },
       "30d": {
         "available": true,
         "n_samples": 20,
         "range_pct": {
-          "q10": -7.349,
-          "q25": -7.133,
-          "median": 0.042,
-          "q75": 7.211,
-          "q90": 7.258
+          "q10": -7.324,
+          "q25": -6.428,
+          "median": -4.945,
+          "q75": 3.766,
+          "q90": 4.43
         },
-        "mean_pct": -0.388,
-        "std_pct": 6.333,
-        "p_up": 0.5,
-        "p_down": 0.5,
+        "mean_pct": -1.673,
+        "std_pct": 5.394,
+        "p_up": 0.4,
+        "p_down": 0.6,
         "direction": "neutral",
         "confidence": "low",
         "usd_ton": {
-          "q10": -34.67,
-          "q25": -33.65,
-          "median": 0.2,
-          "q75": 34.02,
-          "q90": 34.24,
-          "mean": -1.83
+          "q10": -34.42,
+          "q25": -30.21,
+          "median": -23.24,
+          "q75": 17.7,
+          "q90": 20.82,
+          "mean": -7.86
         },
         "type_filtered": {
-          "n_samples": 554,
-          "mean_pct": 0.824,
-          "std_pct": 7.5,
-          "p_up": 0.54,
-          "q10": -7.564,
-          "q90": 10.835
+          "n_samples": 454,
+          "mean_pct": 0.761,
+          "std_pct": 6.982,
+          "p_up": 0.564,
+          "q10": -8.07,
+          "q90": 9.458
         }
       }
     },
-    "daily_narrative": "Sin evento narrativo activo. Rango tipico diario: -0.90% a +1.79%.",
+    "daily_narrative": "Sin evento narrativo activo. Rango tipico diario: -0.81% a +1.79%.",
     "n_analogs_used": 20,
-    "dist_median": 1.314
+    "dist_median": 1.303
   },
   "backtests": {
     "1d": {
@@ -154,8 +154,8 @@
       "horizon_days": 1,
       "n_decisions": 252,
       "test_months": 12,
-      "cutoff_date": "2025-12-23",
-      "price_per_ton": 471.79,
+      "cutoff_date": "2025-12-24",
+      "price_per_ton": 469.95,
       "strategies": {
         "always_sell": {
           "n_decisions": 252,
@@ -165,39 +165,39 @@
         },
         "always_wait": {
           "n_decisions": 252,
-          "mean_pnl_usd_ton": 0.534,
-          "total_pnl_usd_ton": 134.53,
-          "win_rate_pct": 51.2
+          "mean_pnl_usd_ton": 0.471,
+          "total_pnl_usd_ton": 118.72,
+          "win_rate_pct": 50.4
         },
         "narrative": {
           "n_decisions": 252,
-          "mean_pnl_usd_ton": 0.325,
-          "total_pnl_usd_ton": 81.95,
+          "mean_pnl_usd_ton": 0.324,
+          "total_pnl_usd_ton": 81.63,
           "win_rate_pct": 17.5
         },
         "oracle": {
           "n_decisions": 252,
-          "mean_pnl_usd_ton": 1.89,
-          "total_pnl_usd_ton": 476.24,
-          "win_rate_pct": 51.2
+          "mean_pnl_usd_ton": 1.838,
+          "total_pnl_usd_ton": 463.3,
+          "win_rate_pct": 50.4
         }
       },
       "range_stats": {
-        "all_days_std_pct": 0.849,
-        "event_days_std_pct": 0.814,
-        "no_event_days_std_pct": 0.917,
-        "n_event_days": 170,
-        "n_no_event_days": 82
+        "all_days_std_pct": 0.845,
+        "event_days_std_pct": 0.813,
+        "no_event_days_std_pct": 0.907,
+        "n_event_days": 169,
+        "n_no_event_days": 83
       },
-      "narrative_active_pct": 67.5
+      "narrative_active_pct": 67.1
     },
     "7d": {
       "ok": true,
       "horizon_days": 7,
       "n_decisions": 53,
       "test_months": 12,
-      "cutoff_date": "2025-12-23",
-      "price_per_ton": 471.79,
+      "cutoff_date": "2025-12-24",
+      "price_per_ton": 469.95,
       "strategies": {
         "always_sell": {
           "n_decisions": 53,
@@ -207,39 +207,39 @@
         },
         "always_wait": {
           "n_decisions": 53,
-          "mean_pnl_usd_ton": 3.885,
-          "total_pnl_usd_ton": 205.91,
-          "win_rate_pct": 66.0
+          "mean_pnl_usd_ton": 2.29,
+          "total_pnl_usd_ton": 121.36,
+          "win_rate_pct": 50.9
         },
         "narrative": {
           "n_decisions": 53,
-          "mean_pnl_usd_ton": 1.941,
-          "total_pnl_usd_ton": 102.87,
-          "win_rate_pct": 22.6
+          "mean_pnl_usd_ton": 1.825,
+          "total_pnl_usd_ton": 96.7,
+          "win_rate_pct": 20.8
         },
         "oracle": {
           "n_decisions": 53,
-          "mean_pnl_usd_ton": 7.497,
-          "total_pnl_usd_ton": 397.34,
-          "win_rate_pct": 66.0
+          "mean_pnl_usd_ton": 6.379,
+          "total_pnl_usd_ton": 338.07,
+          "win_rate_pct": 50.9
         }
       },
       "range_stats": {
-        "all_days_std_pct": 2.875,
-        "event_days_std_pct": 2.442,
-        "no_event_days_std_pct": 3.414,
-        "n_event_days": 34,
-        "n_no_event_days": 19
+        "all_days_std_pct": 2.817,
+        "event_days_std_pct": 2.838,
+        "no_event_days_std_pct": 2.762,
+        "n_event_days": 37,
+        "n_no_event_days": 16
       },
-      "narrative_active_pct": 64.2
+      "narrative_active_pct": 69.8
     },
     "15d": {
       "ok": true,
       "horizon_days": 15,
       "n_decisions": 23,
       "test_months": 12,
-      "cutoff_date": "2025-12-23",
-      "price_per_ton": 471.79,
+      "cutoff_date": "2025-12-24",
+      "price_per_ton": 469.95,
       "strategies": {
         "always_sell": {
           "n_decisions": 23,
@@ -249,39 +249,39 @@
         },
         "always_wait": {
           "n_decisions": 23,
-          "mean_pnl_usd_ton": 4.171,
-          "total_pnl_usd_ton": 95.93,
-          "win_rate_pct": 56.5
+          "mean_pnl_usd_ton": 4.927,
+          "total_pnl_usd_ton": 113.31,
+          "win_rate_pct": 52.2
         },
         "narrative": {
           "n_decisions": 23,
-          "mean_pnl_usd_ton": -0.607,
-          "total_pnl_usd_ton": -13.96,
-          "win_rate_pct": 8.7
+          "mean_pnl_usd_ton": 0.562,
+          "total_pnl_usd_ton": 12.92,
+          "win_rate_pct": 17.4
         },
         "oracle": {
           "n_decisions": 23,
-          "mean_pnl_usd_ton": 9.479,
-          "total_pnl_usd_ton": 218.02,
-          "win_rate_pct": 56.5
+          "mean_pnl_usd_ton": 10.363,
+          "total_pnl_usd_ton": 238.34,
+          "win_rate_pct": 52.2
         }
       },
       "range_stats": {
-        "all_days_std_pct": 4.314,
-        "event_days_std_pct": 2.889,
-        "no_event_days_std_pct": 5.479,
-        "n_event_days": 13,
-        "n_no_event_days": 10
+        "all_days_std_pct": 4.3,
+        "event_days_std_pct": 4.037,
+        "no_event_days_std_pct": 4.673,
+        "n_event_days": 14,
+        "n_no_event_days": 9
       },
-      "narrative_active_pct": 56.5
+      "narrative_active_pct": 60.9
     },
     "30d": {
       "ok": true,
       "horizon_days": 30,
       "n_decisions": 12,
       "test_months": 12,
-      "cutoff_date": "2025-12-23",
-      "price_per_ton": 471.79,
+      "cutoff_date": "2025-12-24",
+      "price_per_ton": 469.95,
       "strategies": {
         "always_sell": {
           "n_decisions": 12,
@@ -291,27 +291,27 @@
         },
         "always_wait": {
           "n_decisions": 12,
-          "mean_pnl_usd_ton": 9.225,
-          "total_pnl_usd_ton": 110.7,
+          "mean_pnl_usd_ton": 7.015,
+          "total_pnl_usd_ton": 84.19,
           "win_rate_pct": 75.0
         },
         "narrative": {
           "n_decisions": 12,
-          "mean_pnl_usd_ton": 1.441,
-          "total_pnl_usd_ton": 17.3,
-          "win_rate_pct": 8.3
+          "mean_pnl_usd_ton": 5.571,
+          "total_pnl_usd_ton": 66.85,
+          "win_rate_pct": 16.7
         },
         "oracle": {
           "n_decisions": 12,
-          "mean_pnl_usd_ton": 14.929,
-          "total_pnl_usd_ton": 179.15,
+          "mean_pnl_usd_ton": 12.697,
+          "total_pnl_usd_ton": 152.37,
           "win_rate_pct": 75.0
         }
       },
       "range_stats": {
-        "all_days_std_pct": 5.179,
-        "event_days_std_pct": 3.533,
-        "no_event_days_std_pct": 6.07,
+        "all_days_std_pct": 4.752,
+        "event_days_std_pct": 4.886,
+        "no_event_days_std_pct": 4.537,
         "n_event_days": 5,
         "n_no_event_days": 7
       },

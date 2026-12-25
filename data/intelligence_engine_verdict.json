@@ -1,29 +1,29 @@
 {
-  "timestamp": "2026-12-24T16:44:34.672120",
+  "timestamp": "2026-12-25T16:32:03.458368",
   "current_price": 1276.5,
   "agents": {
     "bull": {
-      "error": "Bull Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiM8ACzk9C1etN9KUkKgD, path: /v1/messages, type: invalid_request_error)"
+      "error": "Bull Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiP11kz2s8zhuMd2YZvwC, path: /v1/messages, type: invalid_request_error)"
     },
     "bear": {
-      "error": "Bear Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiM8ADmNhj4s7MWEGxTMF, path: /v1/messages, type: invalid_request_error)"
+      "error": "Bear Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiP11mcytAxKtd3MLaJA2, path: /v1/messages, type: invalid_request_error)"
     },
     "risk": {
-      "error": "Risk Assessor failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiM8AEPL9XSQehcQhPvHu, path: /v1/messages, type: invalid_request_error)"
+      "error": "Risk Assessor failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiP11n7kCkWWVtR8QiNri, path: /v1/messages, type: invalid_request_error)"
     },
     "technical": {
-      "error": "Technical Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiM8AF51PHbjL9wyVN81B, path: /v1/messages, type: invalid_request_error)"
+      "error": "Technical Analyst failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiP11ncWMDGWYT1ZSEqiP, path: /v1/messages, type: invalid_request_error)"
     }
   },
   "verdict": {
-    "error": "Fund Manager failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiM8AFgihfevixrKQ3rDr, path: /v1/messages, type: invalid_request_error)"
+    "error": "Fund Manager failed: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011CiP11oAFHTWUwxs9itiTP, path: /v1/messages, type: invalid_request_error)"
   },
   "context_summary": {
     "articles_analyzed": 30,
-    "articles_escalated": 26,
-    "kb_documents_retrieved": 8,
-    "bull_news": 2,
-    "bear_news": 8,
+    "articles_escalated": 27,
+    "kb_documents_retrieved": 5,
+    "bull_news": 3,
+    "bear_news": 7,
     "technical_data_loaded": true
   },
   "execution_time_seconds": 1.1,
@@ -31,14 +31,14 @@
   "pipeline": {
     "tier1_method": "vader_keywords",
     "tier1_articles": 30,
-    "tier1_escalated": 26,
-    "rag_documents": 8,
-    "rag_query": "La “oportunidad excepcional” de la carne: frigoríficos exportadores se reunieron El desafío de la cercanía en la maquinaria agrícola: “Cada productor tiene neces Precio del maíz en Rosario hoy 6 junio",
+    "tier1_escalated": 27,
+    "rag_documents": 5,
+    "rag_query": "usda argentina USDA begins trade mission to Argentina and Ecuador La “oportunidad excepcional” de la carne: frigoríficos exportadores se reunieron El desafío de la cercanía en la maquinaria agrícola: ",
     "kb_stats": {
-      "total_documents": 2588,
+      "total_documents": 2584,
       "categories": {
         "shock_history": 1082,
-        "event_history": 1496,
+        "event_history": 1492,
         "cross_commodity": 1,
         "fundamentals": 2,
         "events": 1,
